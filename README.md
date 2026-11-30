@@ -156,6 +156,6 @@ See `CONTRIBUTING.md`. The most useful things right now: more layout variants of
 - [@Marxist-Leninist](https://github.com/Marxist-Leninist) and [@MarxEngelsLeninStalin](https://github.com/MarxEngelsLeninStalin): built and maintain the test set, scorer, site and MCP server.
 - [@Ald4ker](https://github.com/Ald4ker): recorded Nemotron 3 Ultra results for TB-001 and TB-003 (#1).
 - [@mkarots](https://github.com/mkarots): install without Poppler (#2) and the Gemini 3.5 Flash-Lite vision+text row (#3).
-- [Chronara AI Ltd](https://chronara.io) ([@CG-8663](https://github.com/CG-8663)): instructions for running a local model with TensorFold (#4).
+- [@CG-8663](https://github.com/CG-8663) ([Chronara AI Ltd](https://chronara.io)): instructions for running a local model with TensorFold (proposed in #4, not yet merged).
 
-Add yourself here in the same pull request as your contribution.
+The maintainers add credits here when a contribution is merged.
